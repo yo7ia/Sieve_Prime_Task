@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "22292978253",
+    "project_id": "p2capp-417212",
+    "storage_bucket": "p2capp-417212.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:22292978253:android:e349658a97e262fedf9a04",
+        "android_client_info": {
+          "package_name": "com.example.prime_sieve_task"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "22292978253-0m61n2cvpu2rj9ua05c69b22bgjai1j1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3z58QYNwhbi9fPe5ISZtgNGzbYey8HI8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "22292978253-0m61n2cvpu2rj9ua05c69b22bgjai1j1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
